@@ -1,5 +1,5 @@
 # AI Crawler IP Ranges
-> 🕒 **Last check:** `2026-12-11T09:00:25Z` (UTC)
+> 🕒 **Last check:** `2026-12-12T09:00:24Z` (UTC)
 
 IP CIDR ranges of crawlers and bots used for AI model training, indexing, and retrieval.
 
